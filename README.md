@@ -76,3 +76,14 @@ CyberShield is a web application that helps users improve cybersecurity awarenes
 
 \- Final Documentation
 
+
+## Future Enhancements
+
+
+
+\- Multi-factor authentication
+
+\- Security alerts
+
+\- Threat intelligence dashboard
+
